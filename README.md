@@ -78,3 +78,7 @@ The code and comments are in Turkish. The main files are in `uygulama/`:
 I designed this project and built it with AI assistance (Claude). I chose the goals and features, tested the app and decided what to change. The AI wrote much of the code and the synthetic dialogues.
 
 Third-party parts: Resemblyzer weights (Apache-2.0) and the hunspell-tr dictionary by Harun Reşit Zafer (MIT). Their licences are in `uygulama/`. The Onest and Literata fonts embedded in the page use the SIL Open Font License.
+
+## Planned
+
+English, Spanish and German versions. The app currently works only in Turkish: the interface, the model instructions, the spelling check and the synthetic sessions all need to be adapted, and the benchmark repeated for each language.

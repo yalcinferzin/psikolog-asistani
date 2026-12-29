@@ -82,3 +82,7 @@ Third-party parts: Resemblyzer weights (Apache-2.0) and the hunspell-tr dictiona
 ## Planned
 
 English, Spanish and German versions. The app currently works only in Turkish: the interface, the model instructions, the spelling check and the synthetic sessions all need to be adapted, and the benchmark repeated for each language.
+
+## Status
+
+This project is still being developed.

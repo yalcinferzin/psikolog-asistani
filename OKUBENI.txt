@@ -1,0 +1,17 @@
+PSİKOLOG ASİSTANI
+
+1. Zip'i bir klasöre çıkar (örneğin Belgeler). Zip'in içinden çalıştırma.
+2. Duygu modeli için birini seç:
+   a) NVIDIA: ayarlar.env dosyasını Not Defteri ile aç, NVIDIA_API_KEY= satırının sonuna anahtarını yapıştır, kaydet.
+   b) Ollama: ollama.com adresinden kur, sonra Komut İstemi'nde şunu çalıştır: ollama pull qwen3:8b
+3. baslat.bat dosyasına çift tıkla. İlk açılışta kurulum yapar, sonra tarayıcı açılır.
+4. "Yapay seans oluştur"a bas.
+
+- Whisper modeli ilk seansta bir kez iner (yaklaşık 3 GB).
+- Yapay seansın sesleri Microsoft'un çevrimiçi ses hizmetiyle üretilir, internet gerekir.
+- NVIDIA kullanırken seans metni NVIDIA'ya gider. Ollama kullanırken bilgisayarında kalır.
+- Seanslar "veri" klasöründe durur.
+- Sonuçlar taslaktır, teşhis değildir. Risk işareti çıkmaması risk olmadığı anlamına gelmez.
+- Aynı danışanın seansları "Bilgileri düzenle" ekranındaki Danışan adıyla birleşir; iki seanstan sonra gelişim ekranı açılır.
+- Ses ve hız şeritleri danışanın o seanstaki kendi ortasına göredir. Uyuşmazlık uyarıları kesin değildir.
+- Konuşanlar seslerinden ayrılır. Ses izi modeli: Resemblyzer (Resemble AI, Apache 2.0), lisansı uygulama klasöründe.

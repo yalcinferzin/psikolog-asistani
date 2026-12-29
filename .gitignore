@@ -1,0 +1,10 @@
+# API key and session records never go to GitHub
+ayarlar.env
+.env
+veri/
+.venv/
+__pycache__/
+*.pyc
+*.wav
+*.mp3
+*.tmp
